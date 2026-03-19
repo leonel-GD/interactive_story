@@ -1,0 +1,40 @@
+body {
+    font-family: Georgia, serif;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 0 20px;
+    background-color: #f5f0e8;
+    color: #1a1a1a;
+}
+
+#story-box {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#story-text {
+    font-size: 18px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+#choices-box {
+    text-align: center;
+}
+
+.choice-btn {
+    display: block;
+    margin: 10px auto;
+    background: none;
+    border: none;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #5a3e1b;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 4px 0;
+}
+
+.choice-btn:hover {
+    color: #1a1a1a;
+}
